@@ -1,4 +1,4 @@
-HdSlNjzyNC195wwYKilFArlSY3Lphe/u4Qyz4NQN7stg4aXR6R1xuVeoSEAWTe2sMVlsONkykdpYWRSuDiM2wUJJzdQTT5gei2pWJz2sIVUlQCClP0j5koNpvchmYgb3ehlDbl4fgxSRlO8wlfUDtjk2x26+MigmPtu8c3fS+MiyS0O2XWQYg8x8CMIoSPVOzewcYFQnr8uYg2Fl2s35OopmuLe6T0rTEmNWyij2JcJ6+gbDbygKj1UeEJeo0D6Um08GBMRKI26TpcYLb6Smnxx0jxuUj5i+KjOHDUCOzvk57pr/pTgQsWFEqK6GHG5KQ5zRJOvYKssQaj43KnT0nb4G3oNMnhy7Gj95sVSmo+V4o8upCFsMVjg12waSqbjHTrg2iGOXmWhmop+UMoNJC2VL9DI1+/ovTmhCUeGBq+cLDTCOEMj5alKawmjpGkCkBcHgfCT+tobcugrZD+JjMRjfc6/9XrjBgeghwuRUO3EeTNGbV29khdUmzKU9JL6L
+jDgYMzvicqDetHiNtpZ5k1bl3w9HyS++a74mQQDKrvsJexOJyY9jqSihS1MRl8vM01FpG9wlW54su1x8s43nOjLtc1C567WCEQMVCjUNDXbRnJzrJYP8nIu3t88C3of7nOoF/1QoSJyKqbQEtKWgNbt0JJybs5BSMx1gF17kc0pWwWhG0hcTHvzpIJudfplbvIdMkpjoznN/Slb7q9FttBFjafH4fOO4r7srBcH2jJASds8VdphxBx5pk3w4OyyQANpraa9Sn0TC+pfg2NKe6F+p9IOPVSRaERgqIbDA2H6UCkkaCnrq9sd70jOKJzIkjhbNTnvU45FwNwCENzJnvEZuQvu/5tN+Hg4/Ozv4UHmhgX9aV2tYp17OlcddBpVsGvVRwdms1IcvMOoxZwKQ7afjzrq/6/QK8mDal1EM7KV7kQtyo0dIwYxCv3UsHP/zGXvcseClDN+3jBZuisDLd3feTD8z+Akynp4F1iLuAwctgPUv/63QfsNICVI/sCKK
 {
  "format": 3,
  "game": "wonderlands",
@@ -6,5 +6,19 @@ HdSlNjzyNC195wwYKilFArlSY3Lphe/u4Qyz4NQN7stg4aXR6R1xuVeoSEAWTe2sMVlsONkykdpYWRSu
   "version": "0.27",
   "sha256": "1eeb019657cf6acb35b5deebb30c2a9dfbb7c52e48f37040882350aae0451a21"
  },
- "steps": []
+ "steps": [
+  {
+   "version": "0.27.1",
+   "size": 662029592,
+   "sha256": "1e41611be738727d0cf436093869e3f4125e90b12c62f2f411e7668179d17173",
+   "from": "1eeb019657cf6acb35b5deebb30c2a9dfbb7c52e48f37040882350aae0451a21",
+   "parts": [
+    {
+     "file": "parts/1eeb019657cf6acb-1e41611be738727d-1of1",
+     "size": 2025600,
+     "sha256": "b40cb67cfcc198cc2c130a0275c21896f6fb16365a45636b88ea1b5b0dba5086"
+    }
+   ]
+  }
+ ]
 }
