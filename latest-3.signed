@@ -1,4 +1,4 @@
-jDgYMzvicqDetHiNtpZ5k1bl3w9HyS++a74mQQDKrvsJexOJyY9jqSihS1MRl8vM01FpG9wlW54su1x8s43nOjLtc1C567WCEQMVCjUNDXbRnJzrJYP8nIu3t88C3of7nOoF/1QoSJyKqbQEtKWgNbt0JJybs5BSMx1gF17kc0pWwWhG0hcTHvzpIJudfplbvIdMkpjoznN/Slb7q9FttBFjafH4fOO4r7srBcH2jJASds8VdphxBx5pk3w4OyyQANpraa9Sn0TC+pfg2NKe6F+p9IOPVSRaERgqIbDA2H6UCkkaCnrq9sd70jOKJzIkjhbNTnvU45FwNwCENzJnvEZuQvu/5tN+Hg4/Ozv4UHmhgX9aV2tYp17OlcddBpVsGvVRwdms1IcvMOoxZwKQ7afjzrq/6/QK8mDal1EM7KV7kQtyo0dIwYxCv3UsHP/zGXvcseClDN+3jBZuisDLd3feTD8z+Akynp4F1iLuAwctgPUv/63QfsNICVI/sCKK
+XxUvzVL4L/loBrtCdcRb1MZ0FAL3vABPV7qSS721xbRtTGuYTxGTZ3ACIpS8p1/3oUMYq5m88xHYBYbTOTxKyYGxW9Bsu0OBLemDSM6X9c8zcyElZarVEczSiczoNmGckwec7EQXXshw3JBzSlgNhxTV2Z7ZRk2tKmKRjta4h/4poluFasgiglvvCWZGM2bvVK/wK5aDHJemDQosmHS6vC1TC7o64+pxHXqCnie06fS9j5Ys36sUwLlF9zHuSkxTv6Yjd7fJj/Hv8eUDmHKaet6dADqo67nFz6kTH5LesMiWetSQtPC7vRLrzhAXWMLqa8yYTfea2jmhoVJMHjjo6YoqUtrhEhXw6YIpuBoiBziW08Q0I6E9+CCN8cLNlOXidVitHVUpBSihBjtWmVvc4E44B/oj0D2yaIEhuXs7nLc9BJ+h6LdhQ7aaS3VJ+xVDZWn5+ZDZrEoi9EwRxY/ivz/I1vj2ODdEPUZyHglemfAy1nsfJXqsEhigRyBOt97E
 {
  "format": 3,
  "game": "wonderlands",
@@ -17,6 +17,29 @@ jDgYMzvicqDetHiNtpZ5k1bl3w9HyS++a74mQQDKrvsJexOJyY9jqSihS1MRl8vM01FpG9wlW54su1x8
      "file": "parts/1eeb019657cf6acb-1e41611be738727d-1of1",
      "size": 2025600,
      "sha256": "b40cb67cfcc198cc2c130a0275c21896f6fb16365a45636b88ea1b5b0dba5086"
+    }
+   ]
+  },
+  {
+   "version": "0.28",
+   "size": 731876456,
+   "sha256": "d5dd9d74849a44a13eb8c9a7dbf930d394acf1171b69ba3a397dee0f5b656be1",
+   "from": "1e41611be738727d0cf436093869e3f4125e90b12c62f2f411e7668179d17173",
+   "parts": [
+    {
+     "file": "parts/1e41611be738727d-d5dd9d74849a44a1-1of3",
+     "size": 39706160,
+     "sha256": "aeb3d52f890b7133cfa2454fa7acb203c435bcf1bc81e18b79fafdbf11a6cc51"
+    },
+    {
+     "file": "parts/1e41611be738727d-d5dd9d74849a44a1-2of3",
+     "size": 40011120,
+     "sha256": "d169bc50b4901c26a0821edc41ca60121e9c1169960d692cc00f3bd1946cc97b"
+    },
+    {
+     "file": "parts/1e41611be738727d-d5dd9d74849a44a1-3of3",
+     "size": 2251040,
+     "sha256": "f5c7019f9cb52eafb3cc195b35637edebd5bceabb734f6322ce31547d8fb5abf"
     }
    ]
   }
